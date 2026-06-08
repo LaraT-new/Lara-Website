@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIFA World Cup 2026 Hub</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <span class="brand-mark">26</span>
+        <div>
+          <p>Matchday Hub</p>
+          <strong>World Cup</strong>
+        </div>
+      </div>
+
+      <button class="nav-section active" type="button" aria-current="page">
+        <span class="nav-icon">⚽</span>
+        <span>FIFA World Cup 2026</span>
+      </button>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Canada • Mexico • United States</p>
+          <h1>FIFA World Cup 2026</h1>
+          <p>The expanded 48-team tournament lands across 16 North American host cities, with the opener in Mexico City and the final in New York New Jersey.</p>
+        </div>
+        <div class="hero-panel" aria-label="Tournament snapshot">
+          <div>
+            <span>Teams</span>
+            <strong>48</strong>
+          </div>
+          <div>
+            <span>Matches</span>
+            <strong>104</strong>
+          </div>
+          <div>
+            <span>Host Cities</span>
+            <strong>16</strong>
+          </div>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="FIFA World Cup 2026 tabs">
+        <button class="tab active" type="button" data-tab="overview">Overview</button>
+        <button class="tab" type="button" data-tab="teams">Teams</button>
+        <button class="tab" type="button" data-tab="stadiums">Stadiums</button>
+        <button class="tab" type="button" data-tab="cities">Host Cities</button>
+        <button class="tab" type="button" data-tab="schedule">Match Schedule</button>
+        <button class="tab" type="button" data-tab="events">Fan Events</button>
+        <button class="tab" type="button" data-tab="trivia">Trivia</button>
+        <button class="tab" type="button" data-tab="predictions">Predictions</button>
+        <button class="tab" type="button" data-tab="game">Mini Soccer Game</button>
+        <button class="tab" type="button" data-tab="gallery">Gallery</button>
+      </nav>
+
+      <section class="tab-panels">
+        <article class="tab-panel active" id="overview">
+          <div class="section-heading">
+            <p class="eyebrow">Tournament pulse</p>
+            <h2>A bigger, louder World Cup</h2>
+          </div>
+          <div class="overview-grid">
+            <div class="feature-tile pitch">
+              <h3>Three host nations</h3>
+              <p>Canada, Mexico, and the United States share the stage for the first 48-team FIFA World Cup.</p>
+            </div>
+            <div class="feature-tile">
+              <h3>Opening match</h3>
+              <p>Mexico City Stadium hosts the first match on June 11, 2026.</p>
+            </div>
+            <div class="feature-tile">
+              <h3>Final destination</h3>
+              <p>New York New Jersey Stadium hosts the final on July 19, 2026.</p>
+            </div>
+            <div class="feature-tile">
+              <h3>Fan-first planning</h3>
+              <p>Use the tabs to explore host cities, stadiums, match windows, predictions, trivia, and a tiny arcade warm-up.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="teams">
+          <div class="section-heading">
+            <p class="eyebrow">Road to 2026</p>
+            <h2>Teams to watch</h2>
+          </div>
+          <div class="team-board">
+            <div class="team-card locked"><span>Qualified hosts</span><strong>Canada</strong><small>Co-host</small></div>
+            <div class="team-card locked"><span>Qualified hosts</span><strong>Mexico</strong><small>Co-host</small></div>
+            <div class="team-card locked"><span>Qualified hosts</span><strong>United States</strong><small>Co-host</small></div>
+            <div class="team-card"><span>Contenders</span><strong>Argentina</strong><small>Reigning 2022 champion</small></div>
+            <div class="team-card"><span>Contenders</span><strong>France</strong><small>Deep tournament squad</small></div>
+            <div class="team-card"><span>Contenders</span><strong>Brazil</strong><small>Five-time winners</small></div>
+            <div class="team-card"><span>Contenders</span><strong>England</strong><small>High attacking ceiling</small></div>
+            <div class="team-card"><span>Rising picks</span><strong>Japan</strong><small>Fast, technical, organized</small></div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="stadiums">
+          <div class="section-heading">
+            <p class="eyebrow">Host venues</p>
+            <h2>Stadium spotlight</h2>
+          </div>
+          <div class="card-grid stadium-grid" id="stadiumGrid"></div>
+        </article>
+
+        <article class="tab-panel" id="cities">
+          <div class="section-heading">
+            <p class="eyebrow">Travel planner</p>
+            <h2>Host city playbook</h2>
+          </div>
+          <div class="card-grid city-grid" id="cityGrid"></div>
+        </article>
+
+        <article class="tab-panel" id="schedule">
+          <div class="section-heading">
+            <p class="eyebrow">Match windows</p>
+            <h2>Key schedule moments</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item"><span>Jun 11</span><strong>Opening Match</strong><p>Mexico City Stadium begins the tournament.</p></div>
+            <div class="timeline-item"><span>Jun 11-27</span><strong>Group Stage</strong><p>48 teams compete across the full host-city map.</p></div>
+            <div class="timeline-item"><span>Jun 28-Jul 3</span><strong>Round of 32</strong><p>The expanded knockout phase begins.</p></div>
+            <div class="timeline-item"><span>Jul 4-7</span><strong>Round of 16</strong><p>Survivors move closer to the continental spotlight.</p></div>
+            <div class="timeline-item"><span>Jul 9-11</span><strong>Quarter-finals</strong><p>Eight teams, four statement matches.</p></div>
+            <div class="timeline-item"><span>Jul 14-15</span><strong>Semi-finals</strong><p>Dallas and Atlanta host the last step before the final.</p></div>
+            <div class="timeline-item"><span>Jul 19</span><strong>Final</strong><p>New York New Jersey Stadium crowns the champion.</p></div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="events">
+          <div class="section-heading">
+            <p class="eyebrow">Around the match</p>
+            <h2>Fan events</h2>
+          </div>
+          <div class="event-layout">
+            <div class="event-card live">
+              <h3>Fan festivals</h3>
+              <p>Large public viewing zones, sponsor activations, music, local food, and pre-match build-up in host-city centers.</p>
+            </div>
+            <div class="event-card">
+              <h3>Street football pop-ups</h3>
+              <p>Small-sided games, freestyle demos, youth clinics, and skills challenges in parks and plazas.</p>
+            </div>
+            <div class="event-card">
+              <h3>Culture trails</h3>
+              <p>Museums, murals, food markets, and neighborhood watch parties make each matchday feel local.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="trivia">
+          <div class="section-heading">
+            <p class="eyebrow">Quiz mode</p>
+            <h2>FIFA trivia challenge</h2>
+          </div>
+          <div class="quiz-shell">
+            <div class="quiz-score">
+              <span>Score</span>
+              <strong id="quizScore">0</strong>
+            </div>
+            <div class="quiz-card">
+              <p id="quizProgress">Question 1 of 5</p>
+              <h3 id="quizQuestion"></h3>
+              <div id="quizOptions" class="quiz-options"></div>
+              <button class="primary-btn" id="nextQuestion" type="button">Next Question</button>
+              <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="predictions">
+          <div class="section-heading">
+            <p class="eyebrow">Pick your winner</p>
+            <h2>Champion prediction</h2>
+          </div>
+          <div class="prediction-layout">
+            <label class="select-wrap" for="championSelect">
+              <span>Predicted champion</span>
+              <select id="championSelect">
+                <option value="">Choose a team</option>
+                <option>Argentina</option>
+                <option>Brazil</option>
+                <option>Canada</option>
+                <option>England</option>
+                <option>France</option>
+                <option>Germany</option>
+                <option>Japan</option>
+                <option>Mexico</option>
+                <option>Morocco</option>
+                <option>Netherlands</option>
+                <option>Portugal</option>
+                <option>Spain</option>
+                <option>United States</option>
+              </select>
+            </label>
+            <div class="prediction-card" id="predictionCard">
+              <span>Your pick appears here</span>
+              <strong>Who lifts the trophy?</strong>
+              <p>Select a champion and the hub will lock in your bold call.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="game">
+          <div class="section-heading">
+            <p class="eyebrow">Arcade warm-up</p>
+            <h2>Mini soccer game</h2>
+          </div>
+          <div class="game-shell">
+            <div class="game-topline">
+              <div><span>Score</span><strong id="gameScore">0</strong></div>
+              <div><span>Timer</span><strong id="gameTimer">45</strong></div>
+              <div><span>Status</span><strong id="gameStatus">Ready</strong></div>
+            </div>
+            <canvas id="soccerGame" width="760" height="430" aria-label="Mini soccer field game"></canvas>
+            <div class="game-actions">
+              <button class="primary-btn" id="startGame" type="button">Start</button>
+              <button class="secondary-btn" id="restartGame" type="button">Restart</button>
+            </div>
+            <p class="instructions">Move with arrow keys or the on-screen buttons. Dribble into the ball, dodge the red defenders, and push the ball into the glowing goal.</p>
+            <div class="mobile-controls" aria-label="Mobile game controls">
+              <button type="button" data-move="up">▲</button>
+              <div>
+                <button type="button" data-move="left">◀</button>
+                <button type="button" data-move="down">▼</button>
+                <button type="button" data-move="right">▶</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tab-panel" id="gallery">
+          <div class="section-heading">
+            <p class="eyebrow">Visual wall</p>
+            <h2>Gallery</h2>
+          </div>
+          <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=80" alt="Soccer ball on a bright stadium field">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=80" alt="Fans cheering with flags in a stadium">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=80" alt="Soccer player kicking a ball on the pitch">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80" alt="Large stadium under match lights">
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
